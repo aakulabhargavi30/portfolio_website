@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <section class="hero">
+  <img src="{{ url_for('static', filename='profile.jpeg.jpeg') }}"
+     alt="Profile Photo" class="profile-pic">
+  </section>
+
+     <title>Aakula Bhargavi - Portfolio</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+  <!-- Nav -->
+  <nav>
+    <div class="nav-container">
+      <h1 class="logo">My Portfolio</h1>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero Section - No Image -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1><span class="accent">Hi, I'm Aakula Bhargavi</span></h1>
+      <p>Full Stack Developer | AI & ML Enthusiast</p>
+      <a href="#projects" class="hero-btn">View My Work</a>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      I am Aakula Bhargavi, a passionate Computer Science student specializing in 
+      Artificial Intelligence and Machine Learning. I enjoy transforming creative ideas 
+      into real-world web applications using modern technologies. I have developed projects 
+      such as Subway Surfers Clone. My goal is to become a skilled software engineer and create 
+      technology that positively impacts people.
+    </p>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills-container">
+      <span class="skill-btn">Python</span>
+      <span class="skill-btn">Game Development</span>
+      <span class="skill-btn">DBMS</span>
+      <span class="skill-btn">HTML</span>
+      <span class="skill-btn">MongoDB</span>
+      <span class="skill-btn">Node.js</span>
+      <span class="skill-btn">CSS</span>
+      <span class="skill-btn">JavaScript</span>
+      <span class="skill-btn">SQL</span>
+      <span class="skill-btn">Machine Learning</span>
+      <span class="skill-btn">AI</span>
+    </div>
+  </section>
+
+  <!-- Projects Section - From Database -->
+<section id="projects">
+    <div class="projects-container">
+        <div class="project-card">
+            <img src="/static/subway.png.png" alt="Subway Surfers">
+
+            <div class="project-info">
+                <h3>Subway Surfers</h3>
+                <p>
+                    Endless runner game with obstacle detection,
+                    coin collection, power-ups and high score system
+                    developed using Unity Engine.
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+  
+  <!-- Contact Section -->
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Email: <a href="mailto:aakulabhargavi01@gmail.com">aakulabhargavi01@gmail.com</a></p>
+    <p>Location: Hyderabad</p>
+  </section>
+  <footer>
+    <p>© 2026 Aakula Bhargavi | portfolio</p>
+  </footer>
+</body>
+</html>
